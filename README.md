@@ -25,6 +25,7 @@
 ## ✍️ Latest Articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Why I Rebuilt WebSpark.HttpClientUtility for .NET 10](https://markhazleton.com/insights/rebuilding-httpclientutility-for-net-10)
 - [The Unexpected Roadmap: Imagination, AI, and Architecture](https://markhazleton.com/insights/unexpected-roadmap-imagination-ai-architecture)
 - [Getting to Know Your Repository with git-spark](https://markhazleton.com/insights/git-spark-know-your-repository)
 - [Two Tables and a Question](https://markhazleton.com/insights/two-tables-and-a-question)
@@ -32,7 +33,6 @@
 - [Python, Spam, and the Holy Grail: A Language History](https://markhazleton.com/insights/python-spam-holy-grail-history)
 - [The Developer Is Not an Order Taker](https://markhazleton.com/insights/the-developer-is-not-an-order-taker)
 - [DevSpark Roadmaps: Planning Before the Agent Builds](https://markhazleton.com/insights/devspark-roadmaps-prospective-specs)
-- [The Same Trick, Different Magic](https://markhazleton.com/insights/same-trick-different-magic)
 <!-- BLOG-POST-LIST:END -->
 
 
